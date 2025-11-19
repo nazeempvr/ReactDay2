@@ -1,0 +1,11 @@
+.employee-card {
+  padding: 15px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.employee-card h3 {
+  margin: 0 0 8px 0;
+}
